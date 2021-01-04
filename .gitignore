@@ -2,3 +2,5 @@ geckodriver.log
 pip-selfcheck.json
 venv
 .idea
+config.bat
+node_modules
